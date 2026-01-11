@@ -1,0 +1,78 @@
+{
+  "brands": [
+    {
+      "id": "1",
+      "name": "LG"
+    },
+    {
+      "id": "2",
+      "name": "Samsung"
+    },
+    {
+      "id": "a520",
+      "name": "APPLE"
+    },
+    {
+      "id": "983b",
+      "name": "hlo"
+    }
+  ],
+  "products": [
+    {
+      "name": "LG TV 32inch",
+      "details": "detail of LG TV 32inch",
+      "brandId": "1",
+      "purchasePrice": "10000",
+      "salePrice": "12000",
+      "availableQuantity": 313,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "LG TV 42inch",
+      "details": "detail",
+      "brandId": "1",
+      "purchasePrice": "20000",
+      "salePrice": "22000",
+      "availableQuantity": 50
+    },
+    {
+      "id": "ed4a",
+      "name": "LG 32inch  ultra hd tv",
+      "details": "",
+      "brandId": "1",
+      "purchasePrice": 10000,
+      "salePrice": 12000,
+      "availableQuantity": 35
+    },
+    {
+      "name": "Samsun Mobile 4G",
+      "details": "detail of Samsun Mobile 4G",
+      "brandId": "2",
+      "purchasePrice": 8000,
+      "salePrice": 9000,
+      "availableQuantity": 130,
+      "id": "116b"
+    }
+  ],
+  "orders": [
+    {
+      "orderNo": "o5",
+      "productId": "ed4a",
+      "quantity": "15",
+      "salePrice": 12000,
+      "discount": "5000",
+      "totalAmount": 175000,
+      "id": "3fae"
+    },
+    {
+      "id": "2a84",
+      "orderNo": "o45",
+      "productId": "1",
+      "quantity": "10",
+      "salePrice": "12000",
+      "discount": "1000",
+      "totalAmount": 119000
+    }
+  ]
+}
